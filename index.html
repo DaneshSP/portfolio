@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#060a14" />
+  <title>Danesh Suresh Payannavar | Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Danesh Suresh Payannavar, an aspiring Data Analyst skilled in Python, SQL and Power BI, with interests in AI and web development." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Danesh Suresh Payannavar | Data Analyst Portfolio" />
+  <meta property="og:description" content="Turning Data into Insights and Ideas into Intelligent Solutions." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (placeholder, replace later with assets/icons/favicon.png) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%233b82f6'/><stop offset='1' stop-color='%2322d3ee'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='%230b1220'/><rect x='3' y='3' width='94' height='94' rx='19' fill='none' stroke='url(%23g)' stroke-width='3'/><text x='50' y='63' font-size='34' font-family='Arial, sans-serif' font-weight='bold' text-anchor='middle' fill='url(%23g)'>DSP</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+<body>
+  <!-- Opening splash screen (fades out after a few seconds) -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader-inner">
+      <span class="preloader-name">Danesh Suresh Payannavar</span>
+      <span class="preloader-sub">Aspiring Data Analyst</span>
+      <span class="preloader-bar" aria-hidden="true"></span>
+    </div>
+  </div>
+<body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Danesh S P, go to top">DSP<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="assets/resume/resume.pdf" class="btn btn-small" download>Download Resume</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="availability">
+            <span class="dot" aria-hidden="true"></span>
+            Open to Data Analyst opportunities
+          </p>
+
+          <p class="greeting">Hello, I'm</p>
+          <h1 class="hero-name">Danesh Suresh Payannavar</h1>
+          <h2 class="hero-headline">Aspiring Data Analyst | Python | SQL | Power BI</h2>
+
+          <p class="hero-intro">
+            I'm building my skills in data analysis, data cleaning and visualization, and I enjoy
+            turning raw data into meaningful insights. I'm also interested in AI, Python and web
+            development, creating practical solutions with technology.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="assets/resume/resume.pdf" class="btn btn-outline" download>Download Resume</a>
+          </div>
+
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/in/danesh-suresh-payannavar-computer-science-and--engineering" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+            </a>
+            <a href="https://github.com/DaneshSP" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+            </a>
+          </div>
+
+          <dl class="hero-stats">
+            <div><dt>Internships</dt><dd>3</dd></div>
+            <div><dt>Projects</dt><dd>6</dd></div>
+            <div><dt>Certifications</dt><dd>6</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-ring">
+            <!-- To change the photo, replace assets/images/profile.jpg -->
+            <img src="assets/images/profile.jpg" alt="Portrait of Danesh Suresh Payannavar" />
+          </div>
+          <p class="location">Bangalore, India</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Turning raw data into meaningful insights</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              I'm a Computer Science and Engineering student based in Bangalore, developing my skills in
+              data analysis, data cleaning, exploratory data analysis, visualization and problem-solving.
+              I enjoy turning raw data into meaningful insights and building practical technology solutions.
+            </p>
+
+            <h3>Career Objective</h3>
+            <p>
+              To start my career as a Data Analyst, where I can apply Python, SQL and Power BI to support
+              data-driven decisions while continuing to learn and grow.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <article class="info-card reveal">
+              <h3>Technical Interests</h3>
+              <ul class="tag-list">
+                <li>Data Analysis</li>
+                <li>AI Development</li>
+                <li>Python Development</li>
+                <li>Web Development</li>
+              </ul>
+            </article>
+
+            <article class="info-card reveal">
+              <h3>Key Strengths</h3>
+              <ul class="tag-list">
+                <li>Problem Solving</li>
+                <li>Data Cleaning</li>
+                <li>Attention to Detail</li>
+                <li>Quick Learner</li>
+              </ul>
+            </article>
+
+            <article class="info-card reveal">
+              <h3>Current Learning Goals</h3>
+              <ul class="tag-list">
+                <li>Advanced SQL</li>
+                <li>Power BI &amp; DAX</li>
+                <li>Machine Learning basics</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Technical Skills</p>
+          <h2 class="section-title">Tools and technologies I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Programming</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Data Analysis</h3>
+            <ul class="tag-list">
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Data Cleaning</li>
+              <li>Exploratory Data Analysis</li>
+              <li>Data Manipulation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Data Visualization &amp; BI</h3>
+            <ul class="tag-list">
+              <li>Power BI</li>
+              <li>DAX</li>
+              <li>Power Query</li>
+              <li>Microsoft Excel</li>
+              <li>Matplotlib</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Databases</h3>
+            <ul class="tag-list">
+              <li>SQL</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Development Tools</h3>
+            <ul class="tag-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>Flask</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= HOW I WORK ================= -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">How I Work</p>
+          <h2 class="section-title">My step-by-step data analytics process</h2>
+        </div>
+
+        <ol class="process">
+          <li class="step reveal">
+            <span class="step-string" aria-hidden="true"></span><span class="step-pin" aria-hidden="true"></span>
+            <article class="step-card">
+              <p class="step-num">Step 01</p>
+              <h3>Understand the Question</h3>
+              <p>I start by clarifying the business problem, what decision the analysis supports and which metrics matter.</p>
+              <ul class="tag-list"><li>Problem Definition</li><li>KPIs</li></ul>
+            </article>
+          </li>
+
+          <li class="step reveal">
+            <span class="step-string" aria-hidden="true"></span><span class="step-pin" aria-hidden="true"></span>
+            <article class="step-card">
+              <p class="step-num">Step 02</p>
+              <h3>Collect &amp; Load Data</h3>
+              <p>I gather the dataset and load it from CSV files into MySQL or Python so it is ready to work with.</p>
+              <ul class="tag-list"><li>CSV</li><li>MySQL</li><li>Python</li></ul>
+            </article>
+          </li>
+
+          <li class="step reveal">
+            <span class="step-string" aria-hidden="true"></span><span class="step-pin" aria-hidden="true"></span>
+            <article class="step-card">
+              <p class="step-num">Step 03</p>
+              <h3>Clean &amp; Prepare</h3>
+              <p>I remove duplicates, handle missing values, fix data types and create the columns the analysis needs.</p>
+              <ul class="tag-list"><li>Pandas</li><li>Power Query</li><li>Data Cleaning</li></ul>
+            </article>
+          </li>
+
+          <li class="step reveal">
+            <span class="step-string" aria-hidden="true"></span><span class="step-pin" aria-hidden="true"></span>
+            <article class="step-card">
+              <p class="step-num">Step 04</p>
+              <h3>Explore &amp; Analyze</h3>
+              <p>I look for patterns, trends and outliers using exploratory analysis and SQL queries with joins, CTEs and window functions.</p>
+              <ul class="tag-list"><li>EDA</li><li>SQL</li><li>NumPy</li></ul>
+            </article>
+          </li>
+
+          <li class="step reveal">
+            <span class="step-string" aria-hidden="true"></span><span class="step-pin" aria-hidden="true"></span>
+            <article class="step-card">
+              <p class="step-num">Step 05</p>
+              <h3>Visualize</h3>
+              <p>I turn the results into clear charts and interactive dashboards, with DAX measures and slicers for easy exploring.</p>
+              <ul class="tag-list"><li>Power BI</li><li>DAX</li><li>Matplotlib</li></ul>
+            </article>
+          </li>
+
+          <li class="step reveal">
+            <span class="step-string" aria-hidden="true"></span><span class="step-pin" aria-hidden="true"></span>
+            <article class="step-card">
+              <p class="step-num">Step 06</p>
+              <h3>Validate &amp; Share Insights</h3>
+              <p>I double-check the numbers, then explain the findings and recommendations in plain language.</p>
+              <ul class="tag-list"><li>Validation</li><li>Insights</li><li>Reporting</li></ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Featured Projects</p>
+          <h2 class="section-title">Work that shows how I think and build</h2>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="analytics" aria-pressed="false">Data Analytics</button>
+          <button class="filter-btn" data-filter="development" aria-pressed="false">Development</button>
+          <button class="filter-btn" data-filter="ai" aria-pressed="false">AI</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Advanced SQL Business Analysis -->
+          <article class="project-card reveal" data-category="analytics">
+            <div class="project-thumb">
+              <img src="assets/projects/sql-1.png" alt="SQL query results for the business analysis" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">Data Analytics</p>
+              <h3>Advanced SQL Business Analysis</h3>
+              <p>MySQL analysis of an e-commerce dataset (1,500 customers, 9,000 orders) answering questions on top products, top customers, monthly sales and lapsed customers.</p>
+              <ul class="tag-list">
+                <li>MySQL</li><li>SQL</li><li>CTEs</li><li>Window Functions</li>
+              </ul>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" data-case="sql-analysis">View Case Study</button>
+                <a class="btn btn-outline btn-sm" href="https://github.com/DaneshSP/advanced-sql-business-analysis" target="_blank" rel="noopener noreferrer">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Netflix Movies Analytics Dashboard -->
+          <article class="project-card reveal" data-category="analytics">
+            <div class="project-thumb">
+              <img src="assets/projects/netflix-1.png" alt="Netflix Movies Analytics Dashboard built in Power BI" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">Data Analytics</p>
+              <h3>Netflix Movies Analytics Dashboard</h3>
+              <p>Interactive Power BI dashboard exploring about 16K Netflix movies (2010 to 2025) by country, genre, score and release year.</p>
+              <ul class="tag-list">
+                <li>Power BI</li><li>Power Query</li><li>DAX</li>
+              </ul>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" data-case="netflix">View Case Study</button>
+                <a class="btn btn-outline btn-sm" href="https://github.com/DaneshSP/Netflix-Movies-Power-BI-Dashboard" target="_blank" rel="noopener noreferrer">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- E-Commerce Sales & Customer Analytics -->
+          <article class="project-card reveal" data-category="analytics">
+            <div class="project-thumb">
+              <img src="assets/projects/ecommerce-1.png" alt="Screenshot of the e-commerce analytics dashboard" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">Data Analytics</p>
+              <h3>E-Commerce Sales &amp; Customer Analytics</h3>
+              <p>End-to-end analysis of 96K delivered orders (13.22M BRL revenue) using Python, SQL and a 3-page Power BI dashboard.</p>
+              <ul class="tag-list">
+                <li>SQL</li><li>Python</li><li>Pandas</li><li>Power BI</li>
+              </ul>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" data-case="ecommerce">View Case Study</button>
+                <a class="btn btn-outline btn-sm" href="https://github.com/DaneshSP/ecommerce-sales-customer-analytics" target="_blank" rel="noopener noreferrer">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Retail Sales & Inventory Analysis -->
+          <article class="project-card reveal" data-category="analytics">
+            <div class="project-thumb">
+              <img src="assets/projects/retail-1.jpeg" alt="Retail Sales and Inventory Analysis Power BI dashboard" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">Data Analytics</p>
+              <h3>Retail Sales &amp; Inventory Analysis</h3>
+              <p>MySQL and Power BI analysis of 73,100 retail records covering sales, stock levels, product performance and discount effects across 5 stores and 4 regions.</p>
+              <ul class="tag-list">
+                <li>MySQL</li><li>Power Query</li><li>Power BI</li>
+              </ul>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" data-case="retail">View Case Study</button>
+                <a class="btn btn-outline btn-sm" href="https://github.com/DaneshSP/Retail-Sales-Inventory-Analysis" target="_blank" rel="noopener noreferrer">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI Coding Mentor Platform -->
+          <article class="project-card reveal" data-category="development ai">
+            <div class="project-thumb">
+              <img src="assets/projects/coding-mentor-0.jpeg" alt="AI Coding Mentor login page" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">Development · AI</p>
+              <h3>AI Coding Mentor Platform</h3>
+              <p>AI-powered coding platform for beginners with courses, practice problems, an in-browser code runner, a hint-first AI mentor and a proctored quiz that issues verifiable certificates.</p>
+              <ul class="tag-list">
+                <li>Python</li><li>Flask</li><li>Google Gemini</li><li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" data-case="coding-mentor">View Case Study</button>
+                <a class="btn btn-outline btn-sm" href="https://github.com/DaneshSP/ai-coding-mentor" target="_blank" rel="noopener noreferrer">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI-Powered Image & Video Analysis Platform -->
+          <article class="project-card reveal" data-category="ai">
+            <!-- When you have a screenshot, replace the div below with:
+                 <div class="project-thumb"><img src="assets/projects/image-video-analysis.png" alt="Image and video analysis platform" loading="lazy" /></div> -->
+            <div class="project-thumb project-thumb--empty"><span>Screenshot coming soon</span></div>
+            <div class="project-body">
+              <p class="project-kind">AI · Academic project</p>
+              <h3>AI-Powered Image &amp; Video Analysis Platform</h3>
+              <p>Raspberry Pi based system using Python, OpenCV and TensorFlow Lite for object detection, face recognition and anomaly detection, with a cloud dashboard.</p>
+              <ul class="tag-list">
+                <li>Python</li><li>OpenCV</li><li>TensorFlow Lite</li><li>Raspberry Pi</li>
+              </ul>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" data-case="image-video">View Case Study</button>
+                <a class="btn btn-outline btn-sm" href="https://github.com/DaneshSP" target="_blank" rel="noopener noreferrer">Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case study popup -->
+    <dialog class="case-modal" id="caseModal" aria-labelledby="caseTitle">
+      <button class="case-close" id="caseClose" aria-label="Close case study">&times;</button>
+      <div id="caseContent"></div>
+    </dialog>
+
+    <!-- Image viewer (certificates and project screenshots) -->
+    <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+      <button class="lb-btn lb-close" id="lbClose" aria-label="Close image viewer">&times;</button>
+      <button class="lb-btn lb-nav lb-prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+      <figure class="lb-figure">
+        <img id="lbImg" alt="" />
+        <figcaption id="lbCap"></figcaption>
+      </figure>
+      <button class="lb-btn lb-nav lb-next" id="lbNext" aria-label="Next image">&#8250;</button>
+    </dialog>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Experience</p>
+          <h2 class="section-title">Internships &amp; Practical Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date">Certificate issued 20 Aug 2025 · 4 weeks</p>
+            <h3>Python Developer Intern</h3>
+            <p class="timeline-org">StaxTech</p>
+            <ul class="plain-list">
+              <li>Successfully completed a 4-week Python Developer internship at StaxTech.</li>
+              <li>Certificate ID STAXA076, issued on 20 August 2025 and signed by the Founder &amp; CEO.</li>
+            </ul>
+            <ul class="tag-list"><li>Python</li></ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date">14 Jul 2025 – 14 Aug 2025 · 4 weeks</p>
+            <h3>Python Programming Intern</h3>
+            <p class="timeline-org">Codtech IT Solutions Private Limited · Online</p>
+            <ul class="plain-list">
+              <li>Completed a 4-week online Python Programming internship (14 Jul 2025 – 14 Aug 2025), Intern ID CT04DZ151.</li>
+              <li>Certificate states that performance in the assigned projects was exceptional, showing problem-solving skills and a strong commitment to excellence.</li>
+              <li>Certificate and offer letter include QR codes for verification.</li>
+            </ul>
+            <ul class="tag-list"><li>Python</li></ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date">01 Jul 2025 – 01 Aug 2025 · 1 month</p>
+            <h3>Web Development Intern</h3>
+            <p class="timeline-org">VaultofCodes.in</p>
+            <ul class="plain-list">
+              <li>Completed a 1-month Web Development internship (01 Jul 2025 – 01 Aug 2025).</li>
+              <li>Described by the company as sincere, hardworking, technically sound and result oriented.</li>
+              <li>Certificate carries AICTE Corporate ID CORPORATE6511252d7c3271695622445 and a QR code for verification.</li>
+            </ul>
+            <ul class="tag-list"><li>Web Development</li></ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date">Academic &amp; self-directed projects</p>
+            <h3>Data Analytics Projects</h3>
+            <p class="timeline-org">SQL, Netflix, E-Commerce and Retail analyses</p>
+            <ul class="plain-list">
+              <li>Built four analytics projects using SQL, Python, Pandas and Power BI, from data cleaning to dashboards.</li>
+            </ul>
+            <ul class="tag-list"><li>SQL</li><li>Python</li><li>Power BI</li></ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date">Academic &amp; team projects</p>
+            <h3>AI &amp; Development Projects</h3>
+            <p class="timeline-org">AI Coding Mentor Platform, Image &amp; Video Analysis</p>
+            <ul class="plain-list">
+              <li>Built the AI Coding Mentor Platform with a team, and an academic image and video analysis project.</li>
+            </ul>
+            <ul class="tag-list"><li>Python</li><li>Flask</li><li>OpenCV</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Education</p>
+          <h2 class="section-title">Academic background and certifications</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="info-card reveal">
+            <h3>Degree</h3>
+            <p class="edu-main">B.Tech in Computer Science and Engineering</p>
+            <p class="edu-sub">Presidency University, Bangalore</p>
+            <p class="edu-sub">Expected graduation: 2027 · 4th year, 7th semester</p>
+            <p class="edu-sub">CGPA: 7.37</p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Academic Coursework</h3>
+            <ul class="tag-list">
+              <li>Statistics and Probability</li>
+              <li>Data Structures</li>
+              <li>Python Programming</li>
+            </ul>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Data Analytics Training</h3>
+            <ul class="tag-list">
+              <li>NumPy</li>
+              <li>Pandas</li>
+              <li>Matplotlib</li>
+              <li>SQL</li>
+              <li>Microsoft Excel</li>
+              <li>Power BI</li>
+            </ul>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Certifications &amp; Courses</h3>
+            <ul class="cert-list">
+              <li><span>Data Analytics Job Simulation</span><em>Deloitte (Forage) · 2025</em></li>
+              <li><span>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</span><em>Oracle University · 2025</em></li>
+              <li><span>Introduction to Data Analytics</span><em>Simplilearn SkillUp · 2026</em></li>
+              <li><span>Data Analytics Essentials</span><em>Cisco Networking Academy · 2026</em></li>
+            </ul>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Workshops &amp; Webinars</h3>
+            <ul class="cert-list">
+              <li><span>Data Science &amp; Machine Learning Fundamentals Webinar</span><em>GUVI (HCL) · 2026</em></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= CERTIFICATES ================= -->
+    <section class="section section-alt" id="certificates">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Certificates</p>
+          <h2 class="section-title">Internship certificates</h2>
+        </div>
+
+        <div class="cert-gallery">
+          <figure class="cert-item reveal">
+            <img src="assets/images/cert-vaultofcodes.jpg" alt="Web Development internship certificate from VaultofCodes" loading="lazy" />
+            <figcaption>Web Development Intern · VaultofCodes</figcaption>
+          </figure>
+
+          <figure class="cert-item reveal">
+            <img src="assets/images/cert-codtech.jpg" alt="Python Programming internship certificate from Codtech IT Solutions" loading="lazy" />
+            <figcaption>Python Programming Intern · Codtech IT Solutions</figcaption>
+          </figure>
+
+          <figure class="cert-item reveal">
+            <img src="assets/images/cert-staxtech.jpg" alt="Python Developer internship certificate from StaxTech" loading="lazy" />
+            <figcaption>Python Developer Intern · StaxTech</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Certifications</p>
+          <h2 class="section-title">Courses and certifications I have completed</h2>
+        </div>
+
+        <div class="cc-grid">
+          <article class="cc-card reveal">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true">☁️</span>
+              <span class="cc-date">Nov 2025</span>
+            </div>
+            <h3>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h3>
+            <p class="cc-issuer">Oracle University</p>
+            <p class="cc-topics"><b>Key Topics:</b> AI Foundations, Cloud Infrastructure</p>
+            <a class="cc-link" href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=1F3B43611556715A9866DB1C218FC74D1F84DDFC974126E50A3D162C1763E31F" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+              View Credential <span class="cc-arrow">→</span>
+            </a>
+          </article>
+
+          <article class="cc-card reveal">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true">📊</span>
+              <span class="cc-date">Jun 2025</span>
+            </div>
+            <h3>Data Analytics Job Simulation</h3>
+            <p class="cc-issuer">Deloitte · Forage</p>
+            <p class="cc-topics"><b>Key Topics:</b> Data Analysis, Forensic Technology</p>
+            <p class="cc-id">ID: muA7z3qijFzSqM6eD</p>
+            <a class="cc-link" href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_muA7z3qijFzSqM6eD_1751119336513_completion_certificate.pdf?raw=1" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+              View Certificate PDF <span class="cc-arrow">→</span>
+            </a>
+          </article>
+
+          <article class="cc-card reveal">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true">📈</span>
+              <span class="cc-date">Feb 2026</span>
+            </div>
+            <h3>Data Analytics Essentials</h3>
+            <p class="cc-issuer">Cisco Networking Academy</p>
+            <p class="cc-topics"><b>Key Topics:</b> Data Analytics</p>
+            <a class="cc-link" href="https://share.google/CHEqyd1eFSrbF6HRv" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+              View Credential <span class="cc-arrow">→</span>
+            </a>
+          </article>
+
+          <article class="cc-card reveal">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true">🤖</span>
+              <span class="cc-date">Course</span>
+            </div>
+            <h3>Data Science &amp; Machine Learning Fundamentals</h3>
+            <p class="cc-issuer">GUVI</p>
+            <p class="cc-topics"><b>Key Topics:</b> Data Science, Machine Learning</p>
+            <p class="cc-id">ID: 4yU813d70wI718W47F</p>
+            <a class="cc-link" href="https://www.guvi.in/verify-certificate?id=4yU813d70wI718W47F" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+              Verify Credential <span class="cc-arrow">→</span>
+            </a>
+          </article>
+
+          <article class="cc-card reveal">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true">🐼</span>
+              <span class="cc-date">Course</span>
+            </div>
+            <h3>Data Analysis and Processing with Python using Pandas</h3>
+            <p class="cc-issuer">GUVI</p>
+            <p class="cc-topics"><b>Key Topics:</b> Python, Pandas, Data Processing</p>
+            <p class="cc-id">ID: 9515yt7787i606vu7L</p>
+            <a class="cc-link" href="https://www.guvi.in/verify-certificate?id=9515yt7787i606vu7L" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+              Verify Credential <span class="cc-arrow">→</span>
+            </a>
+          </article>
+          <article class="cc-card reveal">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true">✨</span>
+              <span class="cc-date">Apr 2026</span>
+            </div>
+            <h3>Claude 101</h3>
+            <p class="cc-issuer">Anthropic</p>
+            <p class="cc-topics"><b>Key Topics:</b> Claude, AI Fundamentals</p>
+            <a class="cc-link" href="https://verify.skilljar.com/c/imvdocbdps5k" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+              Verify Credential <span class="cc-arrow">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Contact</p>
+          <h2 class="section-title">Let's work together</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p>I'm open to Data Analyst opportunities and happy to talk about projects or collaborations.</p>
+            <ul class="contact-list">
+              <li><span>Email</span><a href="mailto:daneshsp71@gmail.com">daneshsp71@gmail.com</a></li>
+              <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/danesh-suresh-payannavar-computer-science-and--engineering" target="_blank" rel="noopener noreferrer">View LinkedIn profile</a></li>
+              <li><span>GitHub</span><a href="https://github.com/DaneshSP" target="_blank" rel="noopener noreferrer">github.com/DaneshSP</a></li>
+              <li><span>Location</span>Bangalore, India</li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required />
+              <small class="error" id="nameError"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+              <small class="error" id="emailError"></small>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required />
+              <small class="error" id="subjectError"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <small class="error" id="messageError"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">DSP<span>.</span></a>
+        <p class="footer-tagline">Turning Data into Insights and Ideas into Intelligent Solutions</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero-social">
+        <a href="https://www.linkedin.com/in/danesh-suresh-payannavar-computer-science-and--engineering" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+        </a>
+        <a href="https://github.com/DaneshSP" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+        </a>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Danesh Suresh Payannavar. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
