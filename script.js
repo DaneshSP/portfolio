@@ -669,7 +669,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 // ============ CONTACT FORM ============
 // Paste your Formspree URL here (e.g. "https://formspree.io/f/abcd1234").
 // While this is empty, the form validates but will NOT send, and says so honestly.
-const FORM_ENDPOINT = "https://formspree.io/f/your-form-id";
+const FORM_ENDPOINT = "https://formspree.io/f/mwlognyy";
 
 const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
